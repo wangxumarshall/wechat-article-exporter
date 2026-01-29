@@ -1,0 +1,41 @@
+
+> wechat-article-exporter@2.3.9 dev
+> nuxt dev
+
+[nuxi] Nuxt 3.20.1 (with Nitro 2.12.9, Vite 7.2.2 and Vue 3.5.24)
+
+  ➜ Local:    http://localhost:3000/
+  ➜ Network:  use --host to expose
+
+[nuxt:tailwindcss] ℹ Using default Tailwind CSS file
+
+ WARN  [umami] id is missing or incorrectly configured. Check module config.
+
+
+ WARN  [umami] Your API endpoint is missing or incorrectly configured. Check host and/or customEndpoint in module config.
+
+ℹ [umami] Currently running in test mode due to incorrect/missing options.
+ℹ Nuxt Icon server bundle mode is set to local
+[nuxt:tailwindcss] ℹ Tailwind Viewer: http://localhost:3000/_tailwind/
+
+ WARN  [baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: npm i baseline-browser-mapping@latest -D
+
+✔ Vite client built in 113ms
+✔ Vite server built in 299ms
+[nuxt] ℹ Compiled plugins.server.mjs in 7690.42ms
+[nuxt] ℹ Compiled plugins.client.mjs in 10672.78ms
+[nuxt] ℹ Compiled types/plugins.d.ts in 11346.1ms
+[nuxt] ℹ Compiled plugins.server.mjs in 1100.34ms
+[nuxt] ℹ Compiled plugins.client.mjs in 1361.62ms
+[nuxt] ℹ Compiled types/plugins.d.ts in 1712.12ms
+[nitro] ✔ Nuxt Nitro server built in 18968ms
+ℹ Vite client warmed up in 2ms
+ℹ ✨ new dependencies optimized: date-fns
+ℹ ✨ optimized dependencies changed. reloading
+[nuxt] ℹ Compiled plugins.server.mjs in 9152.34ms
+[nuxt] ℹ Compiled plugins.client.mjs in 9291.33ms
+[nuxt] ℹ Compiled types/plugins.d.ts in 9347.58ms
+ℹ ✨ new dependencies optimized: @sentry/nuxt
+ℹ ✨ optimized dependencies changed. reloading
+ℹ ✨ new dependencies optimized: ag-grid-vue3, lucide-vue-next, @ag-grid-community/locale, exceljs, file-saver, cheerio, turndown, dompurify, vue-shadow-dom
+ℹ ✨ optimized dependencies changed. reloading
